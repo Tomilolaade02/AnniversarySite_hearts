@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 2nd Anniversary</title>
+<meta name="claude:search" content="A romantic anniversary website that stays locked behind a countdown until 22 December, then opens with a surprise love letter and photos, a year-by-year timeline and a short quiz called How well do you know us. Warm rose and gold styling, works on phones, light and dark modes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Dancing+Script:wght@600&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="lock" class="center">
+  <div class="script">Something special is waiting</div>
+  <h1>It opens on <br>22 December</h1>
+  <p class="muted">Come back on our day, my love.</p>
+  <div class="count"><div><b id="d">0</b><small>Days</small></div><div><b id="h">00</b><small>Hours</small></div><div><b id="m">00</b><small>Minutes</small></div><div><b id="s">00</b><small>Seconds</small></div></div>
+</main>
+
+<div id="site" hidden>
+  <nav class="nav" aria-label="Sections">
+    <a href="#about">About us</a>
+    <a href="#memories">Our memories</a>
+    <a href="#journey">Our journey</a>
+  </nav>
+  <header class="hero">
+    <div class="script">22 December · Two years of us</div>
+    <h1>Happy 2nd Anniversary,<br><span style="color:var(--rose)">Nkem</span></h1>
+    <p class="muted">I have something for you.</p>
+    <button class="btn" id="open" type="button">Open your surprise</button>
+  </header>
+
+  <section id="reveal" hidden>
+    <div class="card">
+      <div class="photos"><img src="assets/photo-couple.jpg" alt="Us in matching green"><img src="assets/photo-gown.jpg" alt="Nkem in a green gown"><img src="assets/photo-smile.jpg" alt="Nkem smiling playfully"></div>
+      <p>My baby Nkem,</p>
+      <p>Today makes it exactly two beautiful years of us, and honestly, words cannot fully express how grateful I am to have you in my life.
+         Looking back, I realise that these two years have been more than just a relationship. They have been a journey of love, growth, patience, understanding, learning and building something beautiful together. We’ve had our beautiful moments, our challenges, our disagreements and our reasons to smile, but through it all, one thing remains constant: you mean so much to me.
+         Thank you for loving me, for standing by me, for being my safe place and for making ordinary days feel special. Thank you for the things you do, the sacrifices you make, the laughter we share and even the lessons we learn from our difficult moments.</p>
+      <p>I may not always get everything right, and I know I am not a perfect partner, but I want you to know that my love for you is genuine. I don’t just want to love you when everything is rosy; I want to keep choosing you, understanding you, growing with you and building a future where we can both look back and be proud of the love we nurtured.
+         If I had to do it all over again, I would still choose you. Not because the journey has been perfect, but because you are the best to do life with.
+         Happy 2nd anniversary in advance, my love. ❤️</p>
+      <p>Here’s to more years of beautiful memories, answered prayers, plenty "explain your though process", shared dreams, endless laughter and a love that keeps getting stronger.
+         Two years down, forever to go. I love you, my baby. ❤️</p>
+      <div class="sign">Yours forever, Olufemi</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About us</h2>
+    <p class="sub">Two hearts, one story.</p>
+    <div class="card">
+      <p>I am Olufemi, and she is Nkem, my baby, my best friend and my safe place. We met on a Sunday on our way to church, and I did not know that ordinary moment would change my life.</p>
+      <p>On 22 December 2024 we became us, and since then every day has been better with her in it.</p>
+      <div class="facts">
+        <div class="fact"><small>We met</small><b>On the way to church</b></div>
+        <div class="fact"><small>Together since</small><b>22 December 2024</b></div>
+        <div class="fact"><small>Favourite trip</small><b>Olumo Rock</b></div>
+        <div class="fact"><small>Our song</small><b>Angel</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="memories">
+    <h2>Our memories</h2>
+    <p class="sub">A few of my favourite moments of us.</p>
+    <div class="gallery">
+      <figure><img src="assets/photo-couple.jpg" alt="Us in matching green at a celebration" loading="lazy"><figcaption>Matching green, matching smiles</figcaption></figure>
+      <figure><img src="assets/photo-gown.jpg" alt="Nkem in a green gown" loading="lazy"><figcaption>You, glowing</figcaption></figure>
+      <figure><img src="assets/photo-smile.jpg" alt="Nkem with a playful pout" loading="lazy"><figcaption>My favourite pout</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" poster="assets/p2.jpg" src="assets/v2.mp4"></video><figcaption>Together in green</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" poster="assets/p3.jpg" src="assets/v3.mp4"></video><figcaption>Smiles after dark</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" poster="assets/p1.jpg" src="assets/v1.mp4"></video><figcaption>A moment in motion</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" poster="assets/p4.jpg" src="assets/v4.mp4"></video><figcaption>Out celebrating</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="journey">
+    <h2>Our journey</h2>
+    <p class="sub">Two chapters down, and a third waiting to be written.</p>
+    <div class="tl">
+      <article><time>Year one · 2024–2025</time><h3>We became us</h3><p>It began on a Sunday on the way to church, and on 22 December 2024 we became us. Everything was new, and every day taught me something about you.</p></article>
+      <article><time>Year two · 2025–2026</time><h3>We grew together</h3><p>More laughter, more adventures, more memories and a love that got stronger through every season.</p></article>
+      <article><time>Year three · 2026 onward</time><h3>Our next phase(Honey moon)</h3><p>I cannot wait for what is next. I promise to keep choosing you, every single day.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>How well do you know us?</h2>
+    <p class="sub">Five little questions, just for fun.</p>
+    <div class="quiz card" id="quiz"></div>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Our song</h2>
+    <p class="sub">“Angel” by Ric Hassani. Every time I hear it, I think of you.</p>
+    <a class="btn" href="https://audiomack.com/richassani/song/angel-solo" target="_blank" rel="noopener noreferrer">Listen to “Angel”</a>
+  </section>
+  <footer>Made with love · 22 December 2026 ♥</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
